@@ -7,60 +7,65 @@ export default function Home() {
       <div className="max-w-[1240px] mx-auto flex flex-col gap-6">
 
         {/* Block 1: Hero & Problem Bento (First Screen) */}
-        <section aria-label="Hero Bento Grid" className="grid grid-cols-1 md:grid-cols-12 gap-6 pt-8">
+        <section aria-label="Hero Bento Grid" className="grid grid-cols-1 md:grid-cols-12 gap-4 pt-8">
 
           {/* 1. Context Tile (Top Left) */}
-          <div className="md:col-span-8 bg-[#1C1C1C] rounded-[24px] p-8 md:p-12 flex flex-col justify-center">
-            <div className="mb-8">
+          <div className="md:col-span-8 md:row-span-2 bg-[#1C1C1C] rounded-[32px] p-8 md:p-12 flex flex-col justify-center">
+            <div className="mb-6">
               <span className="inline-block px-4 py-2 bg-[#262626] text-[#9C9C9C] rounded-full text-[14px] font-medium tracking-wide">
                 Яндекс • Product Design
               </span>
             </div>
-            <h1 className="text-[40px] md:text-[56px] font-medium text-white leading-[1.1] tracking-tight mb-6 max-w-2xl">
+            <h1 className="text-[32px] md:text-[40px] xl:text-[48px] font-medium text-white leading-[1.1] tracking-tight mb-4">
               EdTech Admin Panel: редизайн процесса создания курсов
             </h1>
-            <p className="text-[#9C9C9C] text-[18px] md:text-[20px] leading-relaxed max-w-xl">
-              Упростили архитектуру платформы, отказались от модальных окон и сократили время публикации на 22%.
+            <p className="text-[#9C9C9C] text-[16px] md:text-[18px] leading-relaxed">
+              Упростил архитектуру платформы, отказался от модальных окон и сократил время публикации на 22%.
             </p>
           </div>
 
-          {/* 2. Visual Anchor (Metrics) */}
-          <div className="md:col-span-4 bg-[#1C1C1C] rounded-[24px] p-8 md:p-12 flex flex-col justify-center">
-            <h3 className="text-[#E22D79] font-medium mb-8">Ключевая боль</h3>
-            <div className="mb-8">
-              <div className="flex items-baseline gap-2 mb-1">
-                <span className="text-[56px] md:text-[64px] font-medium text-white leading-none tracking-tighter">18</span>
-                <span className="text-[20px] text-zinc-500">мин</span>
-              </div>
-              <p className="text-[#9C9C9C] text-[15px] mt-2 leading-relaxed">
-                тратили на создание курса
-              </p>
+          {/* 2. Visual Anchor 1 (18 min) */}
+          <div className="md:col-span-4 bg-[#1C1C1C] rounded-[32px] p-8 md:p-10 flex flex-col justify-center">
+            <div className="flex items-baseline gap-2 mb-2">
+              <span className="text-[64px] md:text-[80px] font-medium text-white leading-none tracking-tighter">18</span>
+              <span className="text-[24px] text-zinc-500">мин</span>
             </div>
-            <div>
-              <div className="flex items-baseline gap-2 mb-1">
-                <span className="text-[56px] md:text-[64px] font-medium text-white leading-none tracking-tighter">58%</span>
-              </div>
-              <p className="text-[#9C9C9C] text-[15px] mt-2 leading-relaxed">
-                возвращались переделывать структуру заново
-              </p>
-            </div>
+            <p className="text-[#888888] text-[16px] leading-relaxed">
+              среднее время создания курса
+            </p>
           </div>
 
-          {/* 3. Problem / Diagnosis Text Tile */}
-          <div className="md:col-span-4 bg-[#1C1C1C] rounded-[24px] p-8 md:p-12 flex flex-col justify-center">
-            <h3 className="text-[20px] md:text-[24px] font-medium text-white mb-6">Диагноз</h3>
-            <p className="text-[#9C9C9C] text-[16px] leading-[26px]">
-              Перегруженный первый экран смешивал обязательное и второстепенное.
-              Автор терял фокус ещё до того, как напишет первый урок. Модальная логика
-              создавала лишние действия, а дополнительный уровень иерархии ломал предсказуемость.
+          {/* 3. Visual Anchor 2 (58%) */}
+          <div className="md:col-span-4 bg-[#1C1C1C] rounded-[32px] p-8 md:p-10 flex flex-col justify-center">
+            <div className="flex items-baseline gap-2 mb-2">
+              <span className="text-[64px] md:text-[80px] font-medium text-white leading-none tracking-tighter">58%</span>
+            </div>
+            <p className="text-[#888888] text-[16px] leading-relaxed">
+              возвращались переделывать структуру
             </p>
           </div>
 
           {/* 4. Placeholder Screenshot Tile */}
-          <div className="md:col-span-8 bg-white/5 border border-dashed border-white/20 rounded-[24px] p-8 md:p-12 flex items-center justify-center min-h-[300px] hover:bg-white/10 transition-colors">
+          <div className="md:col-span-12 bg-white/5 border border-dashed border-white/20 rounded-[32px] p-8 md:p-12 flex items-center justify-center min-h-[400px] hover:bg-white/10 transition-colors">
             <span className="text-zinc-500 font-medium text-center">
               Скриншот "До / После" интерфейса
             </span>
+          </div>
+        </section>
+
+        {/* 5. Problem / Diagnosis Text (Outside the tiles) */}
+        <section aria-label="Диагноз" className="mt-8 mb-16 px-4 md:px-8">
+          <div className="max-w-2xl">
+            <h3 className="text-[20px] md:text-[24px] font-medium text-white mb-6">Диагноз</h3>
+            <p className="text-[#9C9C9C] text-[16px] leading-[26px] mb-4">
+              Перегруженный первый экран смешивал обязательное и второстепенное.
+            </p>
+            <p className="text-[#9C9C9C] text-[16px] leading-[26px] mb-4">
+              Автор терял фокус ещё до того, как напишет первый урок.
+            </p>
+            <p className="text-[#9C9C9C] text-[16px] leading-[26px]">
+              Модальная логика создавала лишние действия, а дополнительный уровень иерархии ломал предсказуемость.
+            </p>
           </div>
         </section>
 
@@ -211,7 +216,7 @@ export default function Home() {
             <span className="inline-block px-3 py-1 bg-[#262626] text-[#15B6E9] rounded-[8px] text-sm font-medium mb-8">Погружение</span>
             <ul className="space-y-4 text-[#9C9C9C] text-[15px]">
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Обсудил проблему с продуктовой командой</li>
-              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Разобрал сценарий создания создания</li>
+              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Разобрал сценарий создания курса</li>
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Изучил частые вопросы</li>
             </ul>
           </div>
@@ -245,7 +250,7 @@ export default function Home() {
           <div className="md:col-span-4 bg-[#1C1C1C] rounded-[24px] p-8 md:p-10">
             <span className="inline-block px-3 py-1 bg-[#262626] text-[#E22D79] rounded-[8px] text-sm font-medium mb-8">Валидация</span>
             <ul className="space-y-4 text-[#9C9C9C] text-[15px]">
-              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Коридорные тесты провел</li>
+              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Провёл коридорные тесты</li>
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Сравнил количество действий</li>
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Замерил время сценария</li>
             </ul>
@@ -254,7 +259,7 @@ export default function Home() {
           <div className="md:col-span-4 bg-[#1C1C1C] rounded-[24px] p-8 md:p-10">
             <span className="inline-block px-3 py-1 bg-[#262626] text-[#2ebd59] rounded-[8px] text-sm font-medium mb-8">Разработка</span>
             <ul className="space-y-4 text-[#9C9C9C] text-[15px]">
-              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Передал макеты разрабам</li>
+              <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Передал макеты в разработку</li>
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> Собрал JSON токенов</li>
               <li className="flex gap-3 leading-relaxed"><span className="text-zinc-600">—</span> UI-ревью с разработчиками</li>
             </ul>
@@ -266,7 +271,7 @@ export default function Home() {
         {/* ======================================= */}
         <section aria-label="Решение" className="grid grid-cols-1 md:grid-cols-12 gap-6 mt-16">
           <div className="md:col-span-12 mb-2">
-            <h2 className="text-[28px] md:text-[32px] font-medium text-white tracking-tight mb-4">Решение (Интерфейс)</h2>
+            <h2 className="text-[28px] md:text-[32px] font-medium text-white tracking-tight mb-4">Решение</h2>
           </div>
 
           {/* Main Solution text tile */}
@@ -318,6 +323,11 @@ export default function Home() {
               <span className="text-[32px] text-[#A0A0A0] font-normal">шагов</span>
             </div>
             <p className="text-[16px] text-zinc-500 font-medium">9 → 6 шагов</p>
+          </div>
+
+          <div className="md:col-span-12 bg-[#1C1C1C] rounded-[24px] p-8 md:p-12 md:flex md:items-center md:justify-between">
+            <p className="text-[#9C9C9C] text-[16px] md:mb-0 mb-4">Доля авторов, публикующих в первый день</p>
+            <p className="text-[18px] text-zinc-400 font-medium">Не замерялась в этом цикле</p>
           </div>
         </section>
 
